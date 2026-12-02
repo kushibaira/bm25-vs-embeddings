@@ -1,0 +1,61 @@
+id,title,content
+1,Python Programming,"Python is a high-level programming language known for readable syntax, widely used for scripting, automation and data analysis."
+2,Machine Learning,Machine learning lets computers improve at tasks by finding patterns in data instead of following explicitly written rules.
+3,Artificial Intelligence,"Artificial intelligence is the field of building systems that perform tasks normally requiring human intelligence, such as reasoning and perception."
+4,Web Development,"Web development covers building websites and web applications using HTML, CSS and JavaScript on the front end and servers on the back end."
+5,Database Management,"Database management systems store, organize and retrieve structured data, using languages such as SQL to query tables."
+6,Deep Learning,Deep learning uses neural networks with many layers to learn complex representations from large amounts of data.
+7,Data Science,"Data science combines statistics, programming and domain knowledge to extract insights from data."
+8,Cyber Security,"Cyber security protects computers, networks and data from unauthorized access, malware and attacks."
+9,Cloud Computing,"Cloud computing delivers servers, storage and software over the internet so users rent resources instead of owning hardware."
+10,Natural Language Processing,"Natural language processing enables computers to understand, interpret and generate human language."
+11,Football,Football is a team sport where two sides of eleven players try to score goals by moving a ball into the opposing net.
+12,Education,Online learning allows students to access educational courses and study materials through the internet.
+13,Computer Vision,"Computer vision teaches machines to interpret images and video, for tasks like face detection and object recognition."
+14,Operating Systems,An operating system manages hardware resources and provides services such as memory management and process scheduling for programs.
+15,Computer Networks,"Computer networks connect devices so they can exchange data, using protocols such as TCP/IP and hardware like routers and switches."
+16,Blockchain,Blockchain is a distributed ledger where records are grouped into linked blocks that are very hard to alter after being written.
+17,Internet of Things,The Internet of Things connects everyday objects such as sensors and appliances to the internet so they can collect and share data.
+18,Version Control,Version control systems such as Git track changes to files over time so teams can collaborate and revert mistakes.
+19,Software Testing,"Software testing checks that a program behaves as expected, using unit tests, integration tests and automated test suites."
+20,Agile Development,"Agile development builds software in short iterations called sprints, with frequent feedback from customers and teams."
+21,Data Structures,"Data structures such as arrays, linked lists, stacks and trees organize data so programs can access and modify it efficiently."
+22,Algorithms,"An algorithm is a finite sequence of well-defined steps for solving a problem, such as sorting a list or finding a shortest path."
+23,Mobile App Development,"Mobile app development creates software for phones and tablets, targeting platforms such as Android and iOS."
+24,Big Data,Big data refers to datasets so large and fast-growing that they need distributed systems such as Hadoop and Spark to process.
+25,Quantum Computing,"Quantum computing uses qubits that can exist in superpositions, promising speedups for certain problems like factoring."
+26,Robotics,Robotics designs and builds machines that can sense their environment and carry out physical tasks automatically.
+27,Cryptography,Cryptography secures information by transforming it with mathematical techniques such as encryption and digital signatures.
+28,Statistics,"Statistics is the study of collecting, analyzing and interpreting numerical data, including averages, variance and hypothesis tests."
+29,Linear Algebra,"Linear algebra studies vectors, matrices and linear transformations, and underpins much of machine learning."
+30,Docker and Containers,Containers package an application with its dependencies so it runs the same way on any machine.
+31,Climate Change,"Climate change refers to long-term shifts in global temperatures and weather patterns, driven largely by burning fossil fuels."
+32,Renewable Energy,"Renewable energy comes from sources that replenish naturally, such as solar, wind and hydroelectric power."
+33,Photosynthesis,"Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to make glucose and release oxygen."
+34,Human Digestive System,"The digestive system breaks down food into nutrients using the stomach, intestines and enzymes."
+35,Nutrition,"Nutrition is about how food provides the carbohydrates, proteins, fats, vitamins and minerals the body needs."
+36,Exercise and Fitness,"Regular physical exercise strengthens the heart and muscles, improves mood and helps maintain a healthy weight."
+37,Sleep,"Sleep allows the brain and body to recover, and adults generally need seven to nine hours per night."
+38,Vaccines,Vaccines train the immune system to recognize a germ by exposing it to a harmless piece or weakened form of the pathogen.
+39,World War II,"World War II was a global conflict from 1939 to 1945 involving most of the world's nations, ending with the defeat of the Axis powers."
+40,Indian Independence,India gained independence from British rule in 1947 after a long freedom movement led by figures such as Mahatma Gandhi.
+41,Ancient Egypt,"Ancient Egypt was a civilization along the Nile River known for pharaohs, pyramids and hieroglyphic writing."
+42,Solar System,"The solar system consists of the Sun and the planets, moons and other objects that orbit it."
+43,Black Holes,"A black hole is a region of space where gravity is so strong that nothing, not even light, can escape."
+44,Inflation,"Inflation is a general rise in prices over time, which reduces the purchasing power of money."
+45,Stock Market,"A stock market is where shares of companies are bought and sold, letting investors own a portion of a business."
+46,Personal Budgeting,"Budgeting means planning how to spend income, tracking expenses and setting aside savings for future goals."
+47,Cricket,"Cricket is a bat-and-ball sport in which two teams take turns batting and bowling, scoring runs between wickets."
+48,Chess,Chess is a two-player strategy board game where each side tries to checkmate the opponent's king.
+49,Classical Music,"Classical music is a tradition of Western art music that includes composers such as Mozart, Beethoven and Bach."
+50,Photography,"Photography captures images using a camera, with exposure controlled by aperture, shutter speed and ISO."
+51,Coffee,"Coffee is a beverage brewed from roasted coffee beans, valued for its flavor and caffeine content."
+52,Tea,Tea is made by steeping processed leaves of the Camellia sinensis plant in hot water and is among the most consumed drinks worldwide.
+53,Public Speaking,"Public speaking is the skill of delivering a talk to an audience clearly and confidently, using structure and voice control."
+54,Time Management,Time management involves planning and prioritizing tasks so that work is completed effectively within available hours.
+55,Earthquakes,"Earthquakes occur when tectonic plates suddenly shift along faults, releasing energy as seismic waves."
+56,Volcanoes,"Volcanoes are openings in the Earth's crust where molten rock, ash and gas erupt onto the surface."
+57,Electric Vehicles,"Electric vehicles run on battery-powered motors instead of petrol or diesel engines, producing no tailpipe emissions."
+58,Space Exploration,"Space exploration uses rockets, satellites and probes to study space, including crewed missions to the Moon."
+59,Recycling,"Recycling converts used materials such as paper, glass and plastic into new products to reduce waste."
+60,Water Cycle,"The water cycle describes how water evaporates, forms clouds, falls as rain and flows back to oceans and rivers."

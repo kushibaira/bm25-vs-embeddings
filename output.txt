@@ -1,0 +1,84 @@
+﻿
+===== RESULTS =====
+                Hit@1  Precision@3  Recall@3     MRR  Time (s)
+BM25            0.725       0.2667     0.800  0.7701    0.0045
+e5-small-v2     0.975       0.3250     0.975  0.9800    0.8072
+Hybrid (50/50)  0.850       0.3000     0.900  0.8923    0.8117
+
+===== RANK-1 MISSES =====
+
+BM25: 11 miss(es) out of 40
+  Query:    How do computers learn from information?
+  Expected: Machine Learning (ranked #5)
+  Got:      Cryptography
+  Query:    Can machines think and reason like people?
+  Expected: Artificial Intelligence (ranked #7)
+  Got:      Computer Vision
+  Query:    How do I protect my systems from hackers and viruses?
+  Expected: Cyber Security (ranked #10)
+  Got:      Database Management
+  Query:    How do machines recognize faces in photos?
+  Expected: Computer Vision (ranked #3)
+  Got:      Vaccines
+  Query:    A tamper-resistant shared record of transactions
+  Expected: Blockchain (ranked #16)
+  Got:      Python Programming
+  Query:    How do I make sure my code works before release?
+  Expected: Software Testing (ranked #20)
+  Got:      Photosynthesis
+  Query:    Processing massive datasets across many computers
+  Expected: Big Data (ranked #3)
+  Got:      Natural Language Processing
+  Query:    Scrambling messages so only the intended reader can read them
+  Expected: Cryptography (ranked #30)
+  Got:      Docker and Containers
+  Query:    Why is the planet getting warmer?
+  Expected: Climate Change (ranked #31)
+  Got:      Python Programming
+  Query:    Electricity from sun and wind
+  Expected: Renewable Energy (ranked #2)
+  Got:      Solar System
+  Query:    Why does the ground shake?
+  Expected: Earthquakes (ranked #55)
+  Got:      Python Programming
+
+e5-small-v2: 1 miss(es) out of 40
+  Query:    Can machines think and reason like people?
+  Expected: Artificial Intelligence (ranked #5)
+  Got:      Robotics
+
+Hybrid (50/50): 6 miss(es) out of 40
+  Query:    How do computers learn from information?
+  Expected: Machine Learning (ranked #4)
+  Got:      Deep Learning
+  Query:    Can machines think and reason like people?
+  Expected: Artificial Intelligence (ranked #7)
+  Got:      Computer Vision
+  Query:    How do I protect my systems from hackers and viruses?
+  Expected: Cyber Security (ranked #5)
+  Got:      Version Control
+  Query:    How do I make sure my code works before release?
+  Expected: Software Testing (ranked #2)
+  Got:      Photosynthesis
+  Query:    Processing massive datasets across many computers
+  Expected: Big Data (ranked #2)
+  Got:      Natural Language Processing
+  Query:    Scrambling messages so only the intended reader can read them
+  Expected: Cryptography (ranked #10)
+  Got:      Version Control
+
+===== WHO WINS WHERE =====
+BM25 right, embeddings wrong:
+Embeddings right, BM25 wrong:
+   How do computers learn from information?
+   How do I protect my systems from hackers and viruses?
+   How do machines recognize faces in photos?
+   A tamper-resistant shared record of transactions
+   How do I make sure my code works before release?
+   Processing massive datasets across many computers
+   Scrambling messages so only the intended reader can read them
+   Why is the planet getting warmer?
+   Electricity from sun and wind
+   Why does the ground shake?
+
+Saved: results_article2.csv and comparison_article2.png
